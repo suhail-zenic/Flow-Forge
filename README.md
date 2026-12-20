@@ -14,6 +14,8 @@ Drag triggers, API calls and logic onto a canvas, wire them together, and watch 
 ![SignalR](https://img.shields.io/badge/realtime-SignalR-7B42BC)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/suhail-zenic/Flow-Forge)
+
 </div>
 
 ![FlowForge editor showing a live run trace](docs/editor-run-trace.png)
@@ -115,7 +117,11 @@ docker compose up --build
 
 Open **http://localhost:8080**. Data is kept in a Docker volume.
 
-### Option 2: run locally for development
+### Option 2: deploy to Render
+
+Click **Deploy to Render** above (or *New → Blueprint* in Render and pick this repo). [`render.yaml`](render.yaml) builds the Docker image and runs it on the free plan with a `/health` check. Free instances sleep after 15 minutes idle (the first request takes about 50 s to wake one), and the SQLite data resets on each deploy, after which the example workflows are re-seeded.
+
+### Option 3: run locally for development
 
 Prerequisites: [.NET 10 SDK](https://dotnet.microsoft.com/download) and [Node.js 22+](https://nodejs.org).
 
