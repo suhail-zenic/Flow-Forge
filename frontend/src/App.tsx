@@ -16,10 +16,10 @@ export default function App() {
         </Link>
         <nav>
           <NavLink to="/" end>
-            <LayoutDashboard size={15} /> Dashboard
+            <LayoutDashboard size={15} /> <span className="nav-label">Dashboard</span>
           </NavLink>
           <a href="/scalar/v1" target="_blank" rel="noreferrer">
-            <BookOpen size={15} /> API docs
+            <BookOpen size={15} /> <span className="nav-label">API docs</span>
           </a>
         </nav>
         <div className={`live ${live ? 'on' : ''}`} title={live ? 'Receiving live updates' : 'Connecting to the server…'}>
